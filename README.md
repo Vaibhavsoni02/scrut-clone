@@ -1,3 +1,21 @@
+## At a glance
+
+**Created:** 2025-11-07
+
+### Problem
+Needed a realistic compliance SaaS UI to explore workflows and instrument analytics.
+
+### Solution
+A client-side Scrut-like app with Frameworks, Trust Vault, Cloud Testing, Risk, plus Mixpanel tracking.
+
+### Outcome
+A demo platform for product/analytics conversations around compliance tooling.
+
+### Links
+- GitHub: https://github.com/Vaibhavsoni02/scrut-clone
+- Project page: https://vaibhav.pocpe.com/scrut-clone/
+
+---
 # Compliance Automation SaaS Platform
 
 A modern, client-side compliance automation platform with integrated Mixpanel analytics for tracking user engagement and time spent across different modules.
